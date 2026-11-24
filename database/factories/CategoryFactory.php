@@ -1,0 +1,37 @@
+<?php
+
+namespace Database\Factories;
+
+use App\Models\Category;
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+/**
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Category>
+ */
+class CategoryFactory extends Factory
+{
+    protected $model = Category::class;
+
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    public function definition(): array
+    {
+        return [
+            'name' => mb_substr(fake()->words(2, true), 0, 150),
+            'parent_id' => null,
+        ];
+    }
+
+    /**
+     * Assign a parent category to the generated category.
+     */
+    public function withParent(?Category $parent = null): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'parent_id' => $parent?->id ?? Category::factory(),
+        ]);
+    }
+}
