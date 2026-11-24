@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="300" fill="url(#bg)"/>
+  <path d="M126,44 C102,60 88,88 76,120 C94,108 112,86 126,44 Z" fill="#ffffff" opacity="0.95"/>
+  <line x1="72" y1="128" x2="128" y2="42" stroke="#e0f2fe" stroke-width="2" opacity="0.8"/>
+  <rect x="46" y="148" width="108" height="10" rx="2" fill="#f8fafc"/>
+  <rect x="46" y="162" width="108" height="10" rx="2" fill="#e2e8f0"/>
+  <rect x="56" y="172" width="8" height="24" fill="#cbd5e1"/>
+  <rect x="136" y="172" width="8" height="24" fill="#cbd5e1"/>
+  <rect x="24" y="216" width="152" height="1" fill="#e0f2fe" opacity="0.7"/>
+  <text x="100" y="242" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">ФОРРЕСТ ГАМП</text>
+  <text x="100" y="264" text-anchor="middle" fill="#e0f2fe" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2">1994</text>
+  <text x="100" y="282" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="8" letter-spacing="1">KINOTOWER COLLECTION</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="300" fill="url(#bg)"/>
+  <circle cx="30" cy="40" r="1.2" fill="#e2e8f0" opacity="0.8"/>
+  <circle cx="165" cy="52" r="1.5" fill="#fef08a" opacity="0.9"/>
+  <circle cx="52" cy="86" r="1" fill="#cbd5e1" opacity="0.6"/>
+  <circle cx="148" cy="95" r="1.2" fill="#e2e8f0" opacity="0.7"/>
+  <circle cx="25" cy="180" r="1.3" fill="#93c5fd" opacity="0.7"/>
+  <circle cx="176" cy="190" r="1" fill="#e2e8f0" opacity="0.8"/>
+  <circle cx="100" cy="125" r="78" fill="url(#glow)"/>
+  <ellipse cx="100" cy="125" rx="76" ry="16" fill="none" stroke="#fdba74" stroke-width="4" opacity="0.9" transform="rotate(-12 100 125)"/>
+  <ellipse cx="100" cy="125" rx="64" ry="12" fill="none" stroke="#fef3c7" stroke-width="1.5" opacity="0.8" transform="rotate(-12 100 125)"/>
+  <circle cx="100" cy="125" r="30" fill="#020617" stroke="#fb923c" stroke-width="2.5"/>
+  <rect x="24" y="216" width="152" height="1" fill="#fb923c" opacity="0.5"/>
+  <text x="100" y="242" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">ИНТЕРСТЕЛЛАР</text>
+  <text x="100" y="264" text-anchor="middle" fill="#fdba74" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2">2014</text>
+  <text x="100" y="282" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="8" letter-spacing="1">KINOTOWER COLLECTION</text>
+</svg>

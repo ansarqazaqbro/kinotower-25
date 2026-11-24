@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <rect width="200" height="300" fill="#030a04"/>
+  <g fill="#22c55e" font-family="monospace" font-size="11" opacity="0.45">
+    <text x="18" y="34">0 1 1 0 1 0 1 1 0</text>
+    <text x="24" y="54">1 0 1 1 0 1 0 0 1</text>
+    <text x="14" y="74">0 0 1 0 1 1 1 0 1</text>
+    <text x="28" y="94">1 1 0 1 0 0 1 1 0</text>
+    <text x="18" y="114">0 1 0 1 1 0 1 0 1</text>
+    <text x="22" y="134">1 0 1 0 1 1 0 1 1</text>
+    <text x="16" y="154">0 1 1 0 0 1 1 0 0</text>
+    <text x="26" y="174">1 1 0 1 1 0 0 1 1</text>
+    <text x="20" y="194">0 0 1 1 0 1 1 0 1</text>
+  </g>
+  <rect x="44" y="88" width="112" height="58" rx="6" fill="#052e16" stroke="#22c55e" stroke-width="2" opacity="0.92"/>
+  <circle cx="76" cy="117" r="14" fill="#dc2626" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="124" cy="117" r="14" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="28" y="216" width="144" height="1" fill="#22c55e" opacity="0.6"/>
+  <text x="100" y="242" text-anchor="middle" fill="#dcfce7" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="3">МАТРИЦА</text>
+  <text x="100" y="264" text-anchor="middle" fill="#4ade80" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2">1999</text>
+  <text x="100" y="282" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="8" letter-spacing="1" opacity="0.7">KINOTOWER COLLECTION</text>
+</svg>

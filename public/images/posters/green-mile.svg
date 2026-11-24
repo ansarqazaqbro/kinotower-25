@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06281e"/>
+      <stop offset="65%" stop-color="#0d4a35"/>
+      <stop offset="100%" stop-color="#041711"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06281e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="300" fill="url(#bg)"/>
+  <circle cx="100" cy="112" r="82" fill="url(#lamp)"/>
+  <polygon points="48,200 152,200 122,126 78,126" fill="#10b981" opacity="0.25"/>
+  <rect x="64" y="42" width="72" height="158" fill="none" stroke="#6ee7b7" stroke-width="2" opacity="0.45"/>
+  <line x1="82" y1="42" x2="82" y2="200" stroke="#6ee7b7" stroke-width="1.5" opacity="0.45"/>
+  <line x1="100" y1="42" x2="100" y2="200" stroke="#6ee7b7" stroke-width="1.5" opacity="0.45"/>
+  <line x1="118" y1="42" x2="118" y2="200" stroke="#6ee7b7" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="100" cy="86" r="10" fill="#fef08a" opacity="0.95"/>
+  <rect x="24" y="216" width="152" height="1" fill="#34d399" opacity="0.6"/>
+  <text x="100" y="242" text-anchor="middle" fill="#ecfdf5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">ЗЕЛЁНАЯ МИЛЯ</text>
+  <text x="100" y="264" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2">1999</text>
+  <text x="100" y="282" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="8" letter-spacing="1" opacity="0.7">KINOTOWER COLLECTION</text>
+</svg>
